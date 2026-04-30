@@ -1,1 +1,2 @@
 upload daily backup to s3.
+retention period 14 days
